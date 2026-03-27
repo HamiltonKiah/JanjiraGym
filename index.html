@@ -3,64 +3,229 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Janjira Gym</title>
+  <title>Janjira Gym — Train Like a Champion.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;600&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <header>
-    <nav>
-      <div class="logo">Janjira Gym</div>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#classes">Classes</a></li>
-        <li><a href="#contact">Contact</a></li>
+  <!-- NAV -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo">JANJIRA GYM</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html"><span class="nav-cta">Book a Free Class</span></a></li>
       </ul>
     </nav>
   </header>
 
+  <!-- HERO -->
   <section id="home" class="hero">
-    <h1>Welcome to Janjira Gym</h1>
-    <p>Train hard. Live strong.</p>
-    <a href="#classes" class="btn">See Our Classes</a>
+    <div class="hero-inner">
+      <p class="hero-label">Named after a world champion. Taught by one.</p>
+      <h1 class="hero-headline">Train Like<br>a Champion.</h1>
+      <p class="hero-sub">Muay Thai · Kickboxing · Boxing · Kaihewalu Lua<br>Kids, teens, and adults. All levels welcome.</p>
+      <a href="contact.html" class="btn btn-gold">Book a Free Class</a>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">&#8595;</div>
   </section>
 
-  <section id="about">
-    <h2>About Us</h2>
-    <p>Janjira Gym is a community-driven fitness center dedicated to helping you reach your goals.</p>
-  </section>
+  <!-- LINEAGE BANNER -->
+  <div class="banner">
+    <span>6-Time World Champion Lineage</span>
+    <span class="banner-dot">&#9670;</span>
+    <span>40+ Years of Champion Coaching</span>
+    <span class="banner-dot">&#9670;</span>
+    <span>Canoga Park, CA</span>
+    <span class="banner-dot">&#9670;</span>
+    <span>First Class Free</span>
+  </div>
 
-  <section id="classes">
-    <h2>Our Classes</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Strength Training</h3>
-        <p>Build muscle and increase power with guided weight training.</p>
+  <!-- ABOUT / LINEAGE -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="label">Our Story</p>
+        <h2>Forty years of champions.<br>Your turn.</h2>
+        <p class="body-text">Janjira Gym carries a lineage. Named after legendary Thai fighter and trainer <strong>Saekson Janjira</strong> — a 6-time world champion and one of Muay Thai's most celebrated names — the gym is built on a mentorship that began in 1991.</p>
+        <p class="body-text">Head Coach and Grandmaster <strong>Kumu Ajahn David Krapes</strong>, known as the "Trainer of Champions," began his martial arts journey in 1968. A WKA Professional North American Light Heavyweight Champion and two-time Hall of Fame inductee, he has carried the knowledge of world champions forward for over 40 years.</p>
+        <blockquote class="pull-quote">"Learn like a world champion from the beginning."</blockquote>
+        <a href="about.html" class="btn btn-outline">Our Full Story</a>
       </div>
-      <div class="card">
-        <h3>Cardio</h3>
-        <p>Improve endurance and burn calories with high-energy cardio sessions.</p>
-      </div>
-      <div class="card">
-        <h3>Yoga</h3>
-        <p>Improve flexibility, balance, and mental clarity.</p>
+      <div class="about-arts">
+        <p class="label">The Arts We Teach</p>
+        <ul class="arts-list">
+          <li>
+            <span class="art-name">Muay Thai</span>
+            <span class="art-origin">Thailand</span>
+          </li>
+          <li>
+            <span class="art-name">Kickboxing</span>
+            <span class="art-origin">Japan</span>
+          </li>
+          <li>
+            <span class="art-name">American Boxing</span>
+            <span class="art-origin">United States</span>
+          </li>
+          <li>
+            <span class="art-name">Kaihewalu Lua</span>
+            <span class="art-origin">Hawaii</span>
+          </li>
+        </ul>
+        <div class="location-block">
+          <p class="label">Location</p>
+          <p>22235 Sherman Way<br>Canoga Park, CA 91303</p>
+          <p class="location-note">Inside Crunch Fitness — ask at the front desk.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact Us</h2>
-    <form>
-      <input type="text" placeholder="Your Name" required />
-      <input type="email" placeholder="Your Email" required />
-      <textarea placeholder="Your Message" rows="5" required></textarea>
-      <button type="submit" class="btn">Send Message</button>
-    </form>
+  <!-- CLASSES PREVIEW -->
+  <section id="classes" class="section classes">
+    <div class="container">
+      <p class="label center">What We Offer</p>
+      <h2 class="center">One standard: excellence.</h2>
+      <p class="section-sub center">From a 6-year-old's first class to a competitor's fight camp — the same foundations, the same discipline.</p>
+      <div class="cards-grid">
+        <div class="card">
+          <p class="card-label">Signature Program</p>
+          <h3>Muay Thai</h3>
+          <p>The art of eight limbs. Technique, conditioning, and mental discipline from a direct champion lineage. All levels welcome.</p>
+          <a href="classes.html" class="btn btn-outline">Learn More</a>
+        </div>
+        <div class="card">
+          <p class="card-label">Ages 5–11</p>
+          <h3>Kids Program</h3>
+          <p>Discipline starts early. Our youth classes build focus, confidence, and character — the same foundations every Janjira champion is built on.</p>
+          <a href="classes.html" class="btn btn-outline">Learn More</a>
+        </div>
+        <div class="card">
+          <p class="card-label">Strike & Box</p>
+          <h3>Kickboxing & Boxing</h3>
+          <p>High-energy training combining Japanese kickboxing technique with American boxing fundamentals. Great for fitness and competition.</p>
+          <a href="classes.html" class="btn btn-outline">Learn More</a>
+        </div>
+        <div class="card card-featured">
+          <p class="card-label">Traditional</p>
+          <h3>Kaihewalu Lua</h3>
+          <p>The ancient Hawaiian martial art, taught authentically by a 10th-degree black belt. Rarely available outside its lineage.</p>
+          <a href="classes.html" class="btn btn-gold">Learn More</a>
+        </div>
+      </div>
+      <div class="center" style="margin-top:2.5rem;">
+        <a href="schedule.html" class="btn btn-outline">View Full Schedule</a>
+      </div>
+    </div>
   </section>
 
-  <footer>
-    <p>&copy; 2026 Janjira Gym. All rights reserved.</p>
+  <!-- SOCIAL PROOF / COACHES TEASER -->
+  <section class="section coaches">
+    <div class="container">
+      <p class="label center">Trained by Champions</p>
+      <h2 class="center">The lineage is real.</h2>
+      <div class="coaches-grid">
+        <div class="coach-card">
+          <div class="coach-img-placeholder" aria-hidden="true">SK</div>
+          <div class="coach-info">
+            <p class="label">Founder &amp; Legend</p>
+            <h3>Saekson Janjira</h3>
+            <p>6-Time World Muay Thai Champion. One of the most celebrated fighters and trainers in the history of the sport. The name this gym carries.</p>
+            <ul class="credential-list">
+              <li>6-Time World Champion</li>
+              <li>Muay Thai Hall of Fame</li>
+            </ul>
+          </div>
+        </div>
+        <div class="coach-card">
+          <div class="coach-img-placeholder" aria-hidden="true">DK</div>
+          <div class="coach-info">
+            <p class="label">Head Coach &amp; Grandmaster</p>
+            <h3>Kumu Ajahn David Krapes</h3>
+            <p>"Trainer of Champions." Training since 1968. WKA Professional North American Light Heavyweight Champion. Two-time Hall of Fame inductee.</p>
+            <ul class="credential-list">
+              <li>WKA North American Champion (1991)</li>
+              <li>10th-Degree Black Belt — Kaihewalu Lua</li>
+              <li>Two-Time Hall of Fame Inductee</li>
+              <li>Training since 1968</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="center" style="margin-top:2.5rem;">
+        <a href="about.html" class="btn btn-outline">Meet the Coaches</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING TEASER -->
+  <section class="section pricing-teaser">
+    <div class="container">
+      <p class="label center">Memberships</p>
+      <h2 class="center">Your first class is free.</h2>
+      <p class="section-sub center">No commitment needed to start. Try a class, meet the coaches, and see if Janjira is right for you.</p>
+      <div class="pricing-preview-grid">
+        <div class="pricing-preview-card">
+          <p class="label">Adults (18+)</p>
+          <p class="price-from">From <strong>$200</strong><span>/mo</span></p>
+          <p>Unlimited Muay Thai, Kickboxing &amp; Boxing</p>
+        </div>
+        <div class="pricing-preview-card pricing-preview-featured">
+          <p class="label">Kids (Under 17)</p>
+          <p class="price-from">From <strong>$125</strong><span>/mo</span></p>
+          <p>Unlimited youth martial arts classes</p>
+        </div>
+        <div class="pricing-preview-card">
+          <p class="label">Family</p>
+          <p class="price-from">From <strong>$225</strong><span>/mo</span></p>
+          <p>Two kids — the best deal for siblings</p>
+        </div>
+      </div>
+      <div class="center" style="margin-top:2.5rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="pricing.html" class="btn btn-outline">See All Pricing</a>
+        <a href="contact.html" class="btn btn-gold">Book a Free Class</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">JANJIRA GYM</p>
+        <p class="footer-tagline">Train Like a Champion.</p>
+        <p class="footer-address">22235 Sherman Way, Canoga Park, CA 91303</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <p><a href="tel:8186067552">(818) 606-7552</a> — Coach David</p>
+        <p><a href="tel:8189660430">(818) 966-0430</a> — Coach Joe</p>
+        <p><a href="mailto:janjirachampions@gmail.com">janjirachampions@gmail.com</a></p>
+        <p style="margin-top:0.75rem;">
+          <a href="https://instagram.com/JanjiraGymWestValley" target="_blank" rel="noopener">Instagram</a>
+          &nbsp;·&nbsp;
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Janjira Gym. All rights reserved.</p>
+    </div>
   </footer>
 
   <script src="js/main.js"></script>

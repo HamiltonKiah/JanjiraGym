@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Janjira Gym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;600&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo">JANJIRA GYM</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html"><span class="nav-cta">Book a Free Class</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="label">First Class Is on Us</p>
+      <h1>Come see what 40 years of champion coaching feels like.</h1>
+      <p class="page-hero-sub">No experience required. Just show up ready to learn. We'll reach out within 24 hours to confirm your first class.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT MAIN -->
+  <section class="section">
+    <div class="container contact-inner">
+
+      <!-- FORM -->
+      <div>
+        <p class="label">Book Your Free Class</p>
+        <h2 style="margin-bottom:2rem;">Let's get started.</h2>
+        <form class="booking-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+          </div>
+          <div class="form-group">
+            <label for="age-group">I'm signing up for</label>
+            <select id="age-group" name="age-group">
+              <option value="">Select one</option>
+              <option value="myself-adult">Myself (Adult 18+)</option>
+              <option value="myself-teen">Myself (Teen)</option>
+              <option value="my-child">My child</option>
+              <option value="family">My family (multiple people)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="program">Interested In</label>
+            <select id="program" name="program">
+              <option value="">Select a program</option>
+              <option value="muay-thai">Muay Thai</option>
+              <option value="kickboxing">Kickboxing</option>
+              <option value="boxing">American Boxing</option>
+              <option value="kids">Kids Program (Ages 5–11)</option>
+              <option value="lua">Kaihewalu Lua</option>
+              <option value="private">Private Lessons</option>
+              <option value="unsure">Not sure yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="experience">Experience Level</label>
+            <select id="experience" name="experience">
+              <option value="">Select one</option>
+              <option value="none">Complete beginner — never trained before</option>
+              <option value="some">Some experience — trained before</option>
+              <option value="experienced">Experienced — looking for a new gym</option>
+              <option value="competitor">Competitor — looking to train seriously</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Anything else?</label>
+            <textarea id="message" name="message" rows="3" placeholder="Age, questions, scheduling preferences..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Book My Free Class</button>
+          <p class="form-note">We'll reach out within 24 hours to confirm your first class. No commitment required.</p>
+        </form>
+      </div>
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info-panel">
+        <div class="contact-info-block">
+          <p class="label">Call or Text</p>
+          <p><a href="tel:8186067552">(818) 606-7552</a></p>
+          <p class="contact-sub">Coach David</p>
+          <p style="margin-top:0.75rem;"><a href="tel:8189660430">(818) 966-0430</a></p>
+          <p class="contact-sub">Coach Joe</p>
+        </div>
+
+        <div class="contact-info-block">
+          <p class="label">Email</p>
+          <p><a href="mailto:janjirachampions@gmail.com">janjirachampions@gmail.com</a></p>
+        </div>
+
+        <div class="contact-info-block">
+          <p class="label">Location</p>
+          <p>22235 Sherman Way<br>Canoga Park, CA 91303</p>
+          <p class="contact-sub" style="margin-top:0.5rem;">Inside Crunch Fitness. Ask at the front desk to visit our space.</p>
+        </div>
+
+        <div class="contact-info-block">
+          <p class="label">Follow Us</p>
+          <p>
+            <a href="https://instagram.com/JanjiraGymWestValley" target="_blank" rel="noopener">@JanjiraGymWestValley</a> on Instagram
+          </p>
+          <p style="margin-top:0.5rem;">
+            <a href="https://facebook.com" target="_blank" rel="noopener">Team Janjira West Valley</a> on Facebook
+          </p>
+        </div>
+
+        <div class="contact-info-block">
+          <p class="label">Quick Schedule</p>
+          <ul class="quick-schedule">
+            <li><span>Mon–Thu</span> <span>4 PM – 8 PM</span></li>
+            <li><span>Friday</span> <span>5 PM – 8 PM</span></li>
+            <li><span>Saturday</span> <span>10 AM – 11 AM</span></li>
+            <li><span>Sunday</span> <span>Coming Soon</span></li>
+          </ul>
+          <a href="schedule.html" style="font-size:0.8rem; color:var(--gold); text-decoration:none; display:inline-block; margin-top:0.75rem;">View full schedule →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">JANJIRA GYM</p>
+        <p class="footer-tagline">Train Like a Champion.</p>
+        <p class="footer-address">22235 Sherman Way, Canoga Park, CA 91303</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <p><a href="tel:8186067552">(818) 606-7552</a> — Coach David</p>
+        <p><a href="tel:8189660430">(818) 966-0430</a> — Coach Joe</p>
+        <p><a href="mailto:janjirachampions@gmail.com">janjirachampions@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Janjira Gym. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
